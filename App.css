@@ -1,0 +1,159 @@
+body{
+  background-color: rgb(146, 182, 182);
+}
+.App {
+  text-align: center;
+}
+
+.App-logo {
+  height: 40vmin;
+  pointer-events: none;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .App-logo {
+    animation: App-logo-spin infinite 20s linear;
+  }
+}
+
+.App-header {
+  background-color: #282c34;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  font-size: calc(10px + 2vmin);
+  color: white;
+}
+
+.App-link {
+  color: #61dafb;
+}
+
+@keyframes App-logo-spin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+
+
+
+
+@keyframes tatvanBoat {
+  0%, 100% {
+    transform: translateY(0px) rotate(0deg);
+  }
+  25% {
+    transform: translateY(-1px) rotate(-0.6deg);
+  }
+  50% {
+    transform: translateY(-4px) rotate(0.7deg);
+  }
+  75% {
+    transform: translateY(-2px) rotate(-0.5deg);
+  }
+}
+
+@keyframes tatvanWater {
+  0%, 100% {
+    transform: translateX(0px);
+  }
+  50% {
+    transform: translateX(6px);
+  }
+}
+
+@keyframes tatvanBird1 {
+  0%, 100% {
+    transform: translateX(0px) translateY(0px);
+  }
+  50% {
+    transform: translateX(8px) translateY(-3px);
+  }
+}
+
+@keyframes tatvanBird2 {
+  0%, 100% {
+    transform: translateX(0px) translateY(0px);
+  }
+  50% {
+    transform: translateX(-6px) translateY(-4px);
+  }
+}
+
+@keyframes tatvanBird3 {
+  0%, 100% {
+    transform: translateX(0px) translateY(0px);
+  }
+  50% {
+    transform: translateX(7px) translateY(-2px);
+  }
+}
+
+@keyframes tatvanSun {
+  0%, 100% {
+    transform: scale(1);
+    opacity: 1;
+  }
+  50% {
+    transform: scale(1.03);
+    opacity: 0.95;
+  }
+}
+
+.tatvan-boat {
+  animation: tatvanBoat 1.4s ease-in-out infinite;
+  transform-box: fill-box;
+  transform-origin: center;
+}
+
+.tatvan-water {
+  animation: tatvanWater 1s linear infinite;
+}
+
+.tatvan-bird-1 {
+  animation: tatvanBird1 1.4s ease-in-out infinite;
+}
+
+.tatvan-bird-2 {
+  animation: tatvanBird2 1.7s ease-in-out infinite;
+}
+
+.tatvan-bird-3 {
+  animation: tatvanBird3 1.5s ease-in-out infinite;
+}
+
+.tatvan-sun {
+  animation: tatvanSun 2.2s ease-in-out infinite;
+  transform-box: fill-box;
+  transform-origin: center;
+}
+
+
+
+
+
+
+
+.custom-swiper-pagination .custom-bullet {
+  width: 12px;
+  height: 12px;
+  border-radius: 9999px;
+  background: #ff7a1a;
+  opacity: 1;
+  transition: all 0.3s ease;
+  display: inline-block;
+  cursor: pointer;
+}
+
+.custom-swiper-pagination .custom-bullet-active {
+  width: 90px;
+  height: 12px;
+  border-radius: 9999px;
+  background: #ff7a1a;
+}
